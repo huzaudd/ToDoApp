@@ -1,4 +1,4 @@
-FILE_PATH = '../todos.txt'
+FILE_PATH = 'todos.txt'
 ADD_CASE='add'
 SHOW_CASE='show'
 EDIT_CASE='edit'

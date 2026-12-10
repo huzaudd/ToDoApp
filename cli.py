@@ -1,5 +1,6 @@
 from modules import functions
 import time
+
 from modules.constants import (
     ADD_CASE,
     SHOW_CASE,
@@ -7,6 +8,7 @@ from modules.constants import (
     COMPLETE_CASE,
     EXIT_CASE
 )
+
 now= time.strftime('%b-%d-%Y, %H:%M:%S')
 print("It is,",now)
 while True:
