@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the largest planet in our solar system?",
+    "alternatives": [
+      "Earth",
+      "Jupiter",
+      "Saturn",
+      "Neptune"
+    ],
+    "correct_answer": 1
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "alternatives": [
+      "Seoul",
+      "Beijing",
+      "Tokyo",
+      "Bangkok"
+    ],
+    "correct_answer": 2
+  },
+  {
+    "question": "How many legs does a spider have?",
+    "alternatives": [
+      6,
+      10,
+      4,
+      8
+    ],
+    "correct_answer": 3
+  },
+  {
+    "question": "Which language is primarily used for styling web pages?",
+    "alternatives": [
+      "HTML",
+      "CSS",
+      "Python",
+      "SQL"
+    ],
+    "correct_answer": 1
+  },
+  {
+    "question": "What is the chemical symbol for water?",
+    "alternatives": [
+      "CO2",
+      "O2",
+      "H2O",
+      "NaCl"
+    ],
+    "correct_answer": 2
+  }
+]

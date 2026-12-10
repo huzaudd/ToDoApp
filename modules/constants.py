@@ -1,0 +1,6 @@
+FILE_PATH = '../todos.txt'
+ADD_CASE='add'
+SHOW_CASE='show'
+EDIT_CASE='edit'
+COMPLETE_CASE='complete'
+EXIT_CASE='exit'
