@@ -1,6 +1,11 @@
 from modules import functions, constants
 import FreeSimpleGUI as sg
 import time
+import os
+
+if not os.path.exists(constants.FILE_PATH):
+    with open(constants.FILE_PATH,"w") as file:
+        pass
 
 sg.theme("Black")
 label =  sg.Text("Type in a to-do")
@@ -31,9 +36,12 @@ def update_screen():
 
 while True:
     event, values = window.read(timeout=200)
-    window[constants.TIME_KEY].update(value=time.strftime("%b %d, %Y %H:%M:%S "))
-    if event in (sg.WIN_CLOSED, constants.EXIT_CASE):
+
+    if event in (sg.WINDOW_CLOSED, constants.EXIT_CASE):
         break
+
+    window[constants.TIME_KEY].update(value=time.strftime("%b %d, %Y %H:%M:%S "))
+
 
     match event:
         case constants.ADD_CASE :
@@ -63,7 +71,7 @@ while True:
             window[constants.EDIT_CASE].update(disabled=False)
             window[constants.COMPLETE_CASE].update(disabled=False)
 
-        case 'Quit' | sg.WINDOW_CLOSED | constants.EXIT_CASE :
+        case 'Quit' :
             break
 
 
